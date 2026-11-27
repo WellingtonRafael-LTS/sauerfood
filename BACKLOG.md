@@ -6,6 +6,75 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 26/11/2026 — Correcao Estrutural do Ponto de Montagem do Footer no Contato
+- Arquivos: `wireframes/contato/index.html`, `BACKLOG.md`.
+- Resumo:
+  - Eliminados o bloco de script duplicado e o botao whatsapp estatico residual no final do HTML de contato.
+  - Corrigido o container de montagem para <div id="footer-root"></div>, restabelecendo a montagem automatica do footer global pelo main.js com 100% de sucesso em build e lint.
+
+### 26/11/2026 — Remocao do Efeito de Brilho no Foco de Observacoes
+- Arquivos: `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Resumo:
+  - Anulado o efeito de brilho/box-shadow amarelo nas laterais no foco estritamente da caixa de observacoes (textarea), mantendo um foco limpo e neutro.
+
+### 26/11/2026 — Auto-expansao Dinamica do Campo de Observacoes no Contato
+- Arquivos: `wireframes/contato/contato.css`, `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Desativado o redimensionamento manual infinito (resize: none) na caixa de observacoes.
+  - Implementada auto-expansao dinamica suave que preserva a altura minima inicial de 96px e se ajusta automaticamente conforme o volume de texto digitado via contato.js.
+
+### 26/11/2026 — Desacoplamento de Opcoes de Evento e Data Customizada no Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `wireframes/contato/contato.html`, `BACKLOG.md`.
+- Resumo:
+  - Deletado o arquivo legado e orfao contato.html, mantendo apenas index.html na pasta contato.
+  - Desagrupadas as opcoes de Tipo de Evento no select, removendo as conjuncoes e adicionando opcao de selecao neutra.
+  - Implementado seletor de data estilizado com placeholder em portugues (Selecione a data prevista), icone de calendario dourado em SVG e abertura sob demanda do picker nativo.
+
+### 26/11/2026 — Ajuste de Fluidez no Titulo e Tipografia do Hero de Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Resumo:
+  - Tornada a frase Fale com a Sauer Food continua na mesma linha sem quebra forcada (display: inline).
+  - Igualada a tipografia da frase Atendimento sob medida para o seu evento com o paragrafo de detalhes, aplicando o mesmo peso, fonte e entrelinha uniforme.
+
+### 26/11/2026 — Correcao do Alinhamento e Mascara Escura no Hero de Contato
+- Arquivos: `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Resumo:
+  - Blindado o alinhamento estrito a esquerda no hero de Contato, anulando a heranca centralizada legada do global.css.
+  - Alinhados verticalmente tagline, titulo com destaque, divisor dourado e caixa de texto em coluna harmônica identica a secao Essencia da Home.
+  - Calibrada a mascara escura com gradiente horizontal a 90 graus para criar cortina solida na area do texto e deslocar a visibilidade da equipe para a direita com 100% de nitidez e contraste.
+
+### 26/11/2026 — Padronizacao Estrutural e Editorial do Hero de Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Resumo:
+  - Harmonizada a hierarquia tipografica do hero de Contato com base na secao Essencia da Home (tagline, titulo com destaque dourado em linha própria, divisor gradiente dourado e lead-box com dois niveis de leitura).
+
+### 26/11/2026 — Redesign Atmosferico do Hero da Pagina de Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Resumo:
+  - Aplicada composicao cinematografica no hero de Contato com imagem de fundo, vinheta escura multicamadas e animacao heroZoom continua.
+  - Implementado destaque tipografico dourado (.destaque) com italico e sombra ambar no titulo Fale com a Sauer Food.
+
+### 26/11/2026 — Refinamento de Campos e Controles no Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Removido o canal de e-mail ficticio em Canais Oficiais, mantendo apenas WhatsApp, Localizacao e Instagram.
+  - Simplificado o label de identificacao para apenas Nome e removido o placeholder de fundo do campo Observacoes.
+  - Criado controle estilizador customizado para Quantidade de Convidados com setas douradas em SVG integradas a paleta do site e manipulacao via contato.js.
+
+### 24/11/2026 — Adicao de Selecao Multipla de Servicos no Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Implementada selecao multipla de servicos com checkboxes customizados em grid na pagina de contato (permitindo marcar churrasco, finger food, coffee break e espelho magico simultaneamente).
+  - Atualizado contato.js para formatar todos os servicos selecionados na mensagem enviada ao WhatsApp.
+  - Calibrado contato.css com as propriedades solicitadas de .form-control e select.form-control integradas a paleta dourada e fundo escuro.
+
+### 24/11/2026 — Padronizacao Visual e Tipografica da Pagina de Contato
+- Arquivos: `wireframes/contato/contato.css`, `wireframes/contato/index.html`, `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Reestruturado o contato.css aplicando a mesma identidade tipografica da Home (Cormorant Garamond com clamp, Montserrat no corpo, taglines em dourado e botoes padronizados).
+  - Implementado design escuro e refinado para o formulario de orcamento (inputs sem bordas arredondadas, foco dourado e select customizado).
+  - Isolado o envio para WhatsApp em modulo JS dedicado (contato.js) e integrado o ponto de montagem global <div id="footer-root"></div> eliminando rodape e whatsapp duplicados.
+
 ### 19/11/2026 — Sincronizacao de Integracao com a Dev e Resolucao de Conflitos
 - Arquivos: `index.html`, `legado/style.css`, `BACKLOG.md`.
 - Resumo:
