@@ -6,6 +6,13 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 28/11/2026 — Atualizacao de Avaliacao e Ajustes no Rodape
+- Arquivos: `src/components/footer/Footer.js`, `wireframes/inicio/index.html`, `BACKLOG.md`.
+- Resumo:
+  - Substituido o autor da avaliacao de Evento Corporativo Exclusivo para o cliente real Mave Formaturas na pagina inicial.
+  - Removido o item de e-mail (contato@sauerfood.com) do rodape global.
+  - Removida a seta do botao de Solicitar Orcamento no rodape global.
+
 ### 28/11/2026 — Remocao Completa do Sistema de Internacionalizacao (i18n)
 - Arquivos: `src/i18n/*`, `src/main.js`, `src/components/header/Header.js`, `src/components/footer/Footer.js`, `src/components/whatsapp-button/WhatsAppButton.js`, `wireframes/inicio/index.html`, `wireframes/inicio/README.md`, `BACKLOG.md`.
 - Resumo:
