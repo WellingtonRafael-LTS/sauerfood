@@ -10,7 +10,7 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 - Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `BACKLOG.md`.
 - Resumo:
   - Adicionada opcao Outro no select de tipo de evento.
-  - Ocultado o icone nativo duplicado do seletor de data em navegadores WebKit/Chromium, mantendo apenas o icone dourado customizado.
+  - Unificado o icone de data prevista utilizando exclusivamente o indicador nativo estilizavel em dourado, eliminando duplicidade visual.
   - Simplificado o rotulo de Servicos de Interesse, removendo o sufixo explicativo.
 
 ### 28/11/2026 — Atualizacao de Avaliacao e Ajustes no Rodape

@@ -287,35 +287,26 @@ select.form-control option {
   display: flex;
   align-items: center;
   width: 100%;
-  cursor: pointer;
 }
 
 .date-input-wrapper .form-control {
-  padding-right: 46px;
   cursor: pointer;
-}
-
-.date-input-wrapper .date-icon {
-  position: absolute;
-  right: 16px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--dourado);
-  pointer-events: none;
-  transition: transform 0.2s ease, color 0.2s ease;
-}
-
-.date-input-wrapper:hover .date-icon {
-  color: var(--off-white);
-  transform: scale(1.08);
 }
 
 .custom-date-input::-webkit-calendar-picker-indicator,
 input[type="date"]::-webkit-calendar-picker-indicator {
-  display: none;
-  -webkit-appearance: none;
-  opacity: 0;
+  cursor: pointer;
+  filter: invert(74%) sepia(43%) saturate(583%) hue-rotate(5deg) brightness(92%) contrast(87%);
+  font-size: 1.1rem;
+  padding: 0;
+  margin-right: 4px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.custom-date-input::-webkit-calendar-picker-indicator:hover,
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+  transform: scale(1.1);
+  filter: invert(95%) sepia(10%) saturate(200%) hue-rotate(5deg) brightness(100%) contrast(100%);
 }
 
 .servicos-selection-grid {
