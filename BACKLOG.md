@@ -6,6 +6,13 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 28/11/2026 — Ajustes no Formulario de Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Resumo:
+  - Adicionada opcao Outro no select de tipo de evento.
+  - Ocultado o icone nativo duplicado do seletor de data em navegadores WebKit/Chromium, mantendo apenas o icone dourado customizado.
+  - Simplificado o rotulo de Servicos de Interesse, removendo o sufixo explicativo.
+
 ### 28/11/2026 — Atualizacao de Avaliacao e Ajustes no Rodape
 - Arquivos: `src/components/footer/Footer.js`, `wireframes/inicio/index.html`, `BACKLOG.md`.
 - Resumo:
