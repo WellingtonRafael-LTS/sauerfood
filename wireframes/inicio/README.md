@@ -10,10 +10,9 @@
 A pagina Inicial e o ponto central de apresentacao da Sauer Food e a principal porta de entrada do visitante. Seu objetivo e transmitir autoridade gastronomica, requinte e sofisticacao em eventos de medio e grande porte, conduzindo a navegacao ate o cardapio e convertendo o contato prioritariamente para o WhatsApp e solicitacao de orcamento.
 
 ## 2. Arquitetura e Componentizacao
-- Header: montado dinamicamente em #header-root via src/components/header/Header.js com deteccao automatica de pagina ativa, efeito de blur e fundo translucido no scroll, menu responsivo mobile e seletor de idiomas.
+- Header: montado dinamicamente em #header-root via src/components/header/Header.js com deteccao automatica de pagina ativa, efeito de blur e fundo translucido no scroll, menu responsivo mobile e seletor visual de idiomas PT, ES e EN.
 - Footer: montado dinamicamente em #footer-root via src/components/footer/Footer.js, contendo links de navegacao, contato, redes sociais, modais integrados de Politica de Privacidade e Termos de Uso e creditos academicos.
-- Botao Flutuante do WhatsApp: renderizado via src/components/whatsapp-button/WhatsAppButton.js com efeito de pulso continuo e redirecionamento dinamico para o wa.me.
-- Internacionalizacao: suporte completo aos idiomas Portugues, Espanhol e Ingles gerenciado por src/i18n/index.js, com persistencia em localStorage, atualizacao sem recarregar a pagina, traducao do document.title, acessibilidade em aria-label e adaptacao das mensagens do WhatsApp.
+- Botao Flutuante do WhatsApp: renderizado via src/components/whatsapp-button/WhatsAppButton.js com efeito de pulso continuo e redirecionamento para o wa.me.
 
 ## 3. Estrutura de Secoes da Pagina
 1. Hero:
@@ -30,7 +29,7 @@ A pagina Inicial e o ponto central de apresentacao da Sauer Food e a principal p
 5. Depoimentos e Reconhecimento:
    - Testemunhos editoriais de clientes e empresas parceiras atestando pontualidade, atendimento e qualidade gastronomica.
 6. CTA Final - Reserva & Orcamento:
-   - Chamada conclusiva de fechamento com senso de exclusividade de agenda, contendo botao para a pagina de Contato e botao direto para atendimento no WhatsApp com mensagem localizada.
+   - Chamada conclusiva de fechamento com senso de exclusividade de agenda, contendo botao para a pagina de Contato e botao direto para atendimento no WhatsApp.
 
 ## 4. Recursos Tecnicos e Desempenho
 - Otimizacao com requestAnimationFrame para evitar reflows no calculo do mousemove dos cards.

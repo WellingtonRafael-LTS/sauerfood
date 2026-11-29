@@ -6,6 +6,12 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 28/11/2026 — Remocao Completa do Sistema de Internacionalizacao (i18n)
+- Arquivos: `src/i18n/*`, `src/main.js`, `src/components/header/Header.js`, `src/components/footer/Footer.js`, `src/components/whatsapp-button/WhatsAppButton.js`, `wireframes/inicio/index.html`, `wireframes/inicio/README.md`, `BACKLOG.md`.
+- Resumo:
+  - Removido o motor de traducao em src/i18n/ e todas as chamadas, eventos e atributos data-i18n e data-i18n-whatsapp de main.js, Footer.js, WhatsAppButton.js e wireframes/inicio/index.html.
+  - Preservadas as siglas PT, ES e EN no componente Header.js apenas como seletor visual nao implementado.
+
 ### 26/11/2026 — Correcao Estrutural do Ponto de Montagem do Footer no Contato
 - Arquivos: `wireframes/contato/index.html`, `BACKLOG.md`.
 - Resumo:
