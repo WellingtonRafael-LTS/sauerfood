@@ -6,6 +6,12 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 29/11/2026 — Formatacao Premium da Mensagem do WhatsApp no Contato
+- Arquivos: `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Implementada formatacao visual estruturada para o WhatsApp com cabecalho institucional, rotulos em negrito e itens com marcadores para multiplos servicos.
+  - Adicionada conversao automatica da data prevista para o formato brasileiro (DD/MM/AAAA) e sufixo de pessoas para a quantidade de convidados.
+
 ### 28/11/2026 — Ajustes no Formulario de Contato
 - Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `wireframes/contato/contato.js`, `BACKLOG.md`.
 - Resumo:
