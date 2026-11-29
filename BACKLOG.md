@@ -7,10 +7,11 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 ## Historico de Alteracoes
 
 ### 28/11/2026 — Ajustes no Formulario de Contato
-- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `BACKLOG.md`.
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `wireframes/contato/contato.js`, `BACKLOG.md`.
 - Resumo:
   - Adicionada opcao Outro no select de tipo de evento.
   - Unificado o icone de data prevista utilizando exclusivamente o indicador nativo estilizavel em dourado, eliminando duplicidade visual.
+  - Refatorado o gatilho de abertura da data prevista via manipulador de clique modular em contato.js, eliminando scripts inline e conflitos de foco e blur ao clicar proximo ao campo.
   - Simplificado o rotulo de Servicos de Interesse, removendo o sufixo explicativo.
 
 ### 28/11/2026 — Atualizacao de Avaliacao e Ajustes no Rodape

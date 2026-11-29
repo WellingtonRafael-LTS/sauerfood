@@ -71,10 +71,37 @@ export function initAutoResizeTextarea() {
   textarea.addEventListener('input', adjustHeight);
 }
 
+export function initDateInput() {
+  const input = document.getElementById('data');
+  if (!input) {
+    return;
+  }
+
+  input.addEventListener('click', () => {
+    if (input.type !== 'date') {
+      input.type = 'date';
+    }
+    if (typeof input.showPicker === 'function') {
+      try {
+        input.showPicker();
+      } catch {
+        return;
+      }
+    }
+  });
+
+  input.addEventListener('blur', () => {
+    if (!input.value) {
+      input.type = 'text';
+    }
+  });
+}
+
 function initPage() {
   initContatoForm();
   initStepperButtons();
   initAutoResizeTextarea();
+  initDateInput();
 }
 
 if (document.readyState === 'loading') {
