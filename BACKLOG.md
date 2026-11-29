@@ -6,6 +6,17 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 29/11/2026 — Responsividade Total da Pagina Inicio
+- Arquivos: `wireframes/inicio/inicio.css`, `BACKLOG.md`.
+- Resumo:
+  - Corrigido corte do texto dos cards de experiencia no mobile (largura fixa de 380px liberada).
+  - Adicionado bloco para telas de toque (hover: none): icones dos cards e cargo do badge sempre visiveis, sem zoom preso nas imagens.
+  - Fundo da secao de avaliacoes alterado para scroll em telas menores (compatibilidade com iOS).
+  - Padding superior do hero fluido com clamp para manter os CTAs visiveis em telas de 768px de altura.
+  - Badge do retrato centralizado e estatico a partir de 992px; imagens de servicos com aspect-ratio 16/10.
+  - Titulo do hero reduzido abaixo de 480px, padding duplicado da essencia removido e botoes do CTA final com largura total no mobile.
+  - Removidas regras CSS mortas e seletores sem efeito.
+
 ### 29/11/2026 — Formatacao Premium da Mensagem do WhatsApp no Contato
 - Arquivos: `wireframes/contato/contato.js`, `BACKLOG.md`.
 - Resumo:
