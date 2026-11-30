@@ -1,3 +1,14 @@
+function formatarDataBrasileira(dataIso) {
+  if (!dataIso) {
+    return '';
+  }
+  const partes = dataIso.split('-');
+  if (partes.length === 3) {
+    return `${partes[2]}/${partes[1]}/${partes[0]}`;
+  }
+  return dataIso;
+}
+
 export function initContatoForm() {
   const form = document.getElementById('whatsapp-budget-form');
   if (!form) {
@@ -8,25 +19,40 @@ export function initContatoForm() {
     event.preventDefault();
     const nome = document.getElementById('nome')?.value.trim() || '';
     const tipo = document.getElementById('tipo')?.value || '';
-    const data = document.getElementById('data')?.value || '';
+    const dataIso = document.getElementById('data')?.value || '';
+    const dataFormatada = formatarDataBrasileira(dataIso);
     const local = document.getElementById('local')?.value.trim() || '';
     const convidados = document.getElementById('convidados')?.value || '';
     const servicosSelecionados = Array.from(document.querySelectorAll('input[name="servicos"]:checked'))
       .map((checkbox) => checkbox.value);
     const observacoes = document.getElementById('observacoes')?.value.trim() || '';
 
-    const partes = [
-      'Olá, Sauer Food! Gostaria de solicitar um orçamento.',
-      nome ? `Nome: ${nome}` : '',
-      `Tipo de evento: ${tipo}`,
-      data ? `Data prevista: ${data}` : '',
-      local ? `Local: ${local}` : '',
-      convidados ? `Convidados: ${convidados}` : '',
-      servicosSelecionados.length > 0 ? `Serviços: ${servicosSelecionados.join(', ')}` : '',
-      observacoes ? `Observações: ${observacoes}` : '',
+    const blocos = [
+      '*Solicitação de Orçamento — Sauer Food*',
+      '',
+      nome ? `*Nome:* ${nome}` : '',
+      tipo ? `*Tipo de Evento:* ${tipo}` : '',
+      dataFormatada ? `*Data Prevista:* ${dataFormatada}` : '',
+      local ? `*Local:* ${local}` : '',
+      convidados ? `*Convidados:* ${convidados} pessoas` : '',
     ].filter(Boolean);
 
-    const url = `https://wa.me/554598225170?text=${encodeURIComponent(partes.join('\n'))}`;
+    if (servicosSelecionados.length > 0) {
+      blocos.push('');
+      blocos.push('*Serviços de Interesse:*');
+      servicosSelecionados.forEach((servico) => {
+        blocos.push(`• ${servico}`);
+      });
+    }
+
+    if (observacoes) {
+      blocos.push('');
+      blocos.push('*Observações:*');
+      blocos.push(observacoes);
+    }
+
+    const mensagem = blocos.join('\n');
+    const url = `https://wa.me/554598225170?text=${encodeURIComponent(mensagem)}`;
     window.open(url, '_blank', 'noopener,noreferrer');
   });
 }
@@ -71,10 +97,37 @@ export function initAutoResizeTextarea() {
   textarea.addEventListener('input', adjustHeight);
 }
 
+export function initDateInput() {
+  const input = document.getElementById('data');
+  if (!input) {
+    return;
+  }
+
+  input.addEventListener('click', () => {
+    if (input.type !== 'date') {
+      input.type = 'date';
+    }
+    if (typeof input.showPicker === 'function') {
+      try {
+        input.showPicker();
+      } catch {
+        return;
+      }
+    }
+  });
+
+  input.addEventListener('blur', () => {
+    if (!input.value) {
+      input.type = 'text';
+    }
+  });
+}
+
 function initPage() {
   initContatoForm();
   initStepperButtons();
   initAutoResizeTextarea();
+  initDateInput();
 }
 
 if (document.readyState === 'loading') {

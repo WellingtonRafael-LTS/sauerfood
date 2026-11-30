@@ -6,6 +6,44 @@ Regra: registrar de forma sucinta toda alteracao feita no projeto (data, arquivo
 
 ## Historico de Alteracoes
 
+### 29/11/2026 — Responsividade Total da Pagina Inicio
+- Arquivos: `wireframes/inicio/inicio.css`, `BACKLOG.md`.
+- Resumo:
+  - Corrigido corte do texto dos cards de experiencia no mobile (largura fixa de 380px liberada).
+  - Adicionado bloco para telas de toque (hover: none): icones dos cards e cargo do badge sempre visiveis, sem zoom preso nas imagens.
+  - Fundo da secao de avaliacoes alterado para scroll em telas menores (compatibilidade com iOS).
+  - Padding superior do hero fluido com clamp para manter os CTAs visiveis em telas de 768px de altura.
+  - Badge do retrato centralizado e estatico a partir de 992px; imagens de servicos com aspect-ratio 16/10.
+  - Titulo do hero reduzido abaixo de 480px, padding duplicado da essencia removido e botoes do CTA final com largura total no mobile.
+  - Removidas regras CSS mortas e seletores sem efeito.
+
+### 29/11/2026 — Formatacao Premium da Mensagem do WhatsApp no Contato
+- Arquivos: `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Implementada formatacao visual estruturada para o WhatsApp com cabecalho institucional, rotulos em negrito e itens com marcadores para multiplos servicos.
+  - Adicionada conversao automatica da data prevista para o formato brasileiro (DD/MM/AAAA) e sufixo de pessoas para a quantidade de convidados.
+
+### 28/11/2026 — Ajustes no Formulario de Contato
+- Arquivos: `wireframes/contato/index.html`, `wireframes/contato/contato.css`, `wireframes/contato/contato.js`, `BACKLOG.md`.
+- Resumo:
+  - Adicionada opcao Outro no select de tipo de evento.
+  - Unificado o icone de data prevista utilizando exclusivamente o indicador nativo estilizavel em dourado, eliminando duplicidade visual.
+  - Refatorado o gatilho de abertura da data prevista via manipulador de clique modular em contato.js, eliminando scripts inline e conflitos de foco e blur ao clicar proximo ao campo.
+  - Simplificado o rotulo de Servicos de Interesse, removendo o sufixo explicativo.
+
+### 28/11/2026 — Atualizacao de Avaliacao e Ajustes no Rodape
+- Arquivos: `src/components/footer/Footer.js`, `wireframes/inicio/index.html`, `BACKLOG.md`.
+- Resumo:
+  - Substituido o autor da avaliacao de Evento Corporativo Exclusivo para o cliente real Mave Formaturas na pagina inicial.
+  - Removido o item de e-mail (contato@sauerfood.com) do rodape global.
+  - Removida a seta do botao de Solicitar Orcamento no rodape global.
+
+### 28/11/2026 — Remocao Completa do Sistema de Internacionalizacao (i18n)
+- Arquivos: `src/i18n/*`, `src/main.js`, `src/components/header/Header.js`, `src/components/footer/Footer.js`, `src/components/whatsapp-button/WhatsAppButton.js`, `wireframes/inicio/index.html`, `wireframes/inicio/README.md`, `BACKLOG.md`.
+- Resumo:
+  - Removido o motor de traducao em src/i18n/ e todas as chamadas, eventos e atributos data-i18n e data-i18n-whatsapp de main.js, Footer.js, WhatsAppButton.js e wireframes/inicio/index.html.
+  - Preservadas as siglas PT, ES e EN no componente Header.js apenas como seletor visual nao implementado.
+
 ### 26/11/2026 — Correcao Estrutural do Ponto de Montagem do Footer no Contato
 - Arquivos: `wireframes/contato/index.html`, `BACKLOG.md`.
 - Resumo:

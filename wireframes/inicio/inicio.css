@@ -34,7 +34,7 @@
   min-height: 100dvh;
   display: flex;
   align-items: center;
-  padding: 380px 0 90px;
+  padding: clamp(140px, 34vh, 380px) 0 90px;
   background-color: var(--preto);
   overflow: hidden;
 }
@@ -85,14 +85,6 @@
 .hero h1 .destaque {
   margin-top: 4px;
   font-size: clamp(2.9rem, 6.2vw, 5.25rem);
-}
-
-.hero-description {
-  margin-bottom: 10px;
-  font-size: clamp(0.98rem, 1.25vw, 1.12rem);
-  line-height: 1.50;
-  color: rgba(240, 240, 242, 0.86);
-  max-width: 540px;
 }
 
 .essencia-section {
@@ -1047,6 +1039,7 @@
   }
 
   .card-description {
+    width: auto;
     max-height: none;
     opacity: 1;
     transform: none;
@@ -1230,6 +1223,22 @@
     margin-left: 0;
   }
 
+  .portrait-badge {
+    position: static;
+    transform: none;
+    display: flex;
+    width: fit-content;
+    margin: 16px auto 0;
+  }
+
+  .portrait-frame:hover .portrait-badge {
+    transform: none;
+  }
+
+  .avaliacoes-section {
+    background-attachment: scroll;
+  }
+
   .body-finger .finger-food,
   .body-churrasco .churrasco,
   .body-coffe .coffe {
@@ -1241,7 +1250,9 @@
   .body-finger .finger-food-imagem img,
   .body-churrasco .churrasco-imagem img,
   .body-coffe .coffe-imagem img {
-    height: 340px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    max-height: 480px;
   }
 
   .body-finger .finger-food-conteudo,
@@ -1249,13 +1260,6 @@
   .body-coffe .coffe-conteudo {
     padding: 0 24px;
     max-width: 100%;
-  }
-
-  .finger-food,
-  .churrasco,
-  .coffe {
-    flex-direction: column;
-    gap: 40px;
   }
 }
 
@@ -1271,17 +1275,6 @@
     background-position: center, 62% center;
   }
 
-  .portrait-badge {
-    position: static;
-    transform: none;
-    margin-top: 16px;
-    width: auto;
-  }
-
-  .portrait-frame:hover .portrait-badge {
-    transform: none;
-  }
-
   .portrait-frame::before {
     display: none;
   }
@@ -1294,21 +1287,75 @@
     width: 100%;
   }
 
-  .essencia-section,
-  .section-paddingFeatures-section,
-  .section-padding {
-    padding: 64px 20px;
+  .essencia-section {
+    padding: 72px 0;
   }
 
-  .finger-food,
-  .churrasco,
-  .coffe {
-    min-height: auto;
-    padding: 64px 20px;
+  .body-finger,
+  .body-churrasco,
+  .body-coffe {
+    padding: 72px 0;
   }
 
-  .textoDetalhes p br {
-    display: none;
+  .cta-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .cta-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: clamp(2.1rem, 9vw, 2.65rem);
+  }
+
+  .hero h1 .destaque {
+    font-size: clamp(2.3rem, 10vw, 2.9rem);
+  }
+}
+
+@media (hover: none) {
+  .body-finger .finger-food:hover .finger-food-imagem img,
+  .body-churrasco .churrasco:hover .churrasco-imagem img,
+  .body-coffe .coffe:hover .coffe-imagem img,
+  .portrait-frame:hover .portrait-image-box img {
+    transform: none;
+  }
+
+  .portrait-frame:hover::before {
+    transform: none;
+  }
+
+  .badge-role {
+    max-height: 20px;
+    opacity: 1;
+    transform: none;
+    margin-top: 2px;
+  }
+
+  .card-icon {
+    opacity: 1;
+    transform: none;
+  }
+
+  .experiencia-card,
+  .experiencia-cards:hover .experiencia-card:not(:hover),
+  .experiencia-card:hover {
+    flex: 1;
+    opacity: 1;
+    transform: none;
+  }
+
+  .card-description,
+  .experiencia-card:hover .card-description {
+    width: auto;
+    max-height: none;
+    opacity: 1;
+    transform: none;
+    overflow: visible;
   }
 }
 
