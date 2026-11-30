@@ -13,7 +13,7 @@
       rgba(13, 13, 13, 0.55) 45%,
       rgba(13, 13, 13, 0.1) 100%
     ),
-    url("../../public/img/servicos/capa-servicos.png") center / cover no-repeat;
+    url("../../public/img/servicos/capa-servicos.jpeg") center / cover no-repeat;
 }
 
 .servicos-hero-conteudo {
@@ -120,6 +120,11 @@
   color: var(--dourado-suave);
 }
 
+.coffe-titulo {
+  color: var(--texto-escuro);
+  margin-bottom: 30px;
+}
+
 .coffe-imagem {
   position: relative;
   max-width: 400px;
@@ -203,7 +208,7 @@
       rgba(13, 13, 13, 0.55) 45%,
       rgba(13, 13, 13, 0.1) 100%
     ),
-    url("../../public/img/servicos/espelho-servicos.png") center / cover no-repeat;
+    url("../../public/img/servicos/espellho-magico.jpeg") center / cover no-repeat;
 }
 
 .espelho-conteudo {
