@@ -1,7 +1,5 @@
 @import "../../src/styles/global.css";
 
-
-
 .servicos-hero {
   min-height: 90vh;
   display: flex;
@@ -15,7 +13,7 @@
       rgba(13, 13, 13, 0.55) 45%,
       rgba(13, 13, 13, 0.1) 100%
     ),
-    url("Capa.png") center / cover no-repeat;
+    url("../../public/img/servicos/capa-servicos.png") center / cover no-repeat;
 }
 
 .servicos-hero-conteudo {
@@ -23,10 +21,9 @@
   text-align: left;
 }
 
-
 .servicos-hero .tagline {
   justify-content: flex-start;
-  gap: 16px; 
+  gap: 16px;
   margin-bottom: 28px;
 }
 
@@ -39,7 +36,6 @@
   border: 1px solid var(--dourado-suave);
 }
 
-
 .servicos-hero h1 {
   font-size: clamp(2.4rem, 5vw, 4rem);
   line-height: 1.15;
@@ -49,7 +45,6 @@
 .servicos-hero h1 .span {
   display: inline;
 }
-
 
 .servicos-hero p {
   max-width: 560px;
@@ -72,14 +67,10 @@
   }
 }
 
-
-
 .finger-food {
   position: relative;
   justify-content: space-between;
 }
-
-
 
 .finger-food-conteudo {
   max-width: 430px;
@@ -128,7 +119,6 @@
   line-height: 1.6;
   color: var(--dourado-suave);
 }
-
 
 .coffe-imagem {
   position: relative;
@@ -200,7 +190,6 @@
   border-bottom: 1px solid var(--borda-dourada);
 }
 
-
 .page-espelho {
   min-height: 90vh;
   display: flex;
@@ -214,10 +203,8 @@
       rgba(13, 13, 13, 0.55) 45%,
       rgba(13, 13, 13, 0.1) 100%
     ),
-    url("espelho.png") center / cover no-repeat;
+    url("../../public/img/servicos/espelho-servicos.png") center / cover no-repeat;
 }
-
-
 
 .espelho-conteudo {
   width: 100%;
@@ -231,8 +218,6 @@
   justify-content: flex-start;
   margin-bottom: 22px;
 }
-
-
 
 .page-espelho .section-header {
   width: 100%;
@@ -248,7 +233,6 @@
   text-align: left;
   line-height: 1.7;
 }
-
 
 @media (max-width: 992px) {
   .finger-food-descricao {
